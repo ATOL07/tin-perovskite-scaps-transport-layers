@@ -1,0 +1,374 @@
+{
+ "date": "2026-11-29",
+ "method": "SCAPS-1D 3.3.11; targets = device statistics (Aktas, n=32) / champion +/-10% (Ye); z-distance <= 1 = inside band",
+ "devices": {
+  "FASnI3_Aktas2023": {
+   "name": "FASnI3_Aktas2023",
+   "target": {
+    "Voc": 0.594,
+    "Voc_sd": 0.053,
+    "Jsc": 13.2,
+    "Jsc_sd": 3.0,
+    "FF": 64.0,
+    "FF_sd": 6.0,
+    "PCE": 5.0,
+    "PCE_sd": 0.8,
+    "champion": {
+     "Voc": 0.637,
+     "Jsc": 14.3,
+     "FF": 64.0,
+     "PCE": 5.8
+    },
+    "n": 32,
+    "src": "Aktas23 Table S2 (FW scans)"
+   },
+   "v_on_right": true,
+   "front_S": [
+    100.0,
+    10000000.0
+   ],
+   "back_wf": 3.95,
+   "front_wf": 5.4,
+   "stack": [
+    {
+     "name": "C60",
+     "d_nm": 50,
+     "Eg": 1.7,
+     "chi": 4.5,
+     "eps": 6.0,
+     "Nc": 1e+19,
+     "Nv": 1e+19,
+     "mu_n": 1.6,
+     "mu_p": 1.6,
+     "ND": 1e+18,
+     "NA": 0,
+     "Nt": 100000000000000.0,
+     "src": {
+      "d_nm": "Aktas23 SI",
+      "Eg": "Aktas23 Fig1b (4.5/6.2 eV)",
+      "chi": "Aktas23 Fig1b",
+      "mu_n": "Aldamasy (1.6 cm2/Vs measured)",
+      "mu_p": "ASSUMED = mu_n",
+      "eps": "Hakami25",
+      "Nc": "Hakami25",
+      "Nv": "Hakami25",
+      "ND": "Hakami25",
+      "Nt": "Hakami25"
+     }
+    },
+    {
+     "name": "FASnI3",
+     "d_nm": 300,
+     "Eg": 1.4,
+     "chi": 4.12,
+     "eps": 8.2,
+     "Nc": 1e+18,
+     "Nv": 1e+18,
+     "mu_n": 11.0,
+     "mu_p": 11.0,
+     "ND": 0,
+     "NA": 1.5e+17,
+     "Nt": 3e+16,
+     "Krad": 2.3e-10,
+     "sigma": 1e-15,
+     "src": {
+      "d_nm": "Aktas23 text (~300 nm)",
+      "Eg": "Aktas23 Fig1b (3.5/4.9 eV)",
+      "chi": "Aktas23 Fig1b | set to 4.12",
+      "eps": "ASSUMED (no measurement found)",
+      "Nc": "ASSUMED",
+      "Nv": "ASSUMED",
+      "mu_n": "Milot16 THz sum 22 cm2/Vs split equally (ASSUMED split)",
+      "mu_p": "same",
+      "NA": "Aldamasy Hall+PL 1.5e17 cm-3",
+      "Krad": "Milot16 k2",
+      "Nt": "CALIBRATED (this work)"
+     }
+    }
+   ],
+   "interfaces": {
+    "C60/FASnI3": {
+     "N": 1000000000000.0,
+     "sigma": 1e-15,
+     "Et": 0.6
+    }
+   },
+   "fit": {
+    "Nt_FASnI3": [
+     100000000000000.0,
+     1e+17
+    ],
+    "N_if": [
+     1000000000.0,
+     10000000000000.0
+    ],
+    "front_wf": [
+     4.6,
+     4.9
+    ]
+   },
+   "back_wf_effective": 4.5,
+   "N_if": 1000000000000.0,
+   "T_opt": 0.7,
+   "Rs_ohm_cm2": 6.0,
+   "simulated": {
+    "Voc": 0.5843,
+    "Jsc": 13.196,
+    "FF": 65.08,
+    "PCE": 5.018,
+    "z_distance": 0.13
+   },
+   "notes": [
+    "chi 4.12 eV = Tao measured value (Aktas Fig1b 3.5 eV gives a 1.0 eV C60 cliff and Voc <= 0.49 V; Koh 4.55 eV gives Jsc ~9)",
+    "Nt not identifiable from J-V (1e14-3e16 all fit); 3e16 chosen because L ~300 nm is closest to measured 35-265 nm",
+    "N_if (C60/FASnI3) 1e12 cm-2 fitted (set by Voc)",
+    "SAM WF 5.40 eV fitted (measured 5.30; within Kelvin-probe uncertainty); Sn 1e2 cm/s electron-blocking SAM (ASSUMED)",
+    "Ag:BCP 3.95 eV clamped to C60 LUMO 4.50 eV (ohmic limit)",
+    "T_opt 0.70 = common lumped optical factor (same as CsSnI3); Rs 6 Ohm cm2 fitted (FF)"
+   ]
+  },
+  "CsSnI3_Ye2021": {
+   "name": "CsSnI3_Ye2021",
+   "target": {
+    "Voc": 0.47,
+    "Jsc": 18.09,
+    "FF": 64.8,
+    "PCE": 5.5,
+    "Jsc_IPCE": 17.05,
+    "n": 25,
+    "src": "Ye21 Fig 4d champion of 25 pristine devices; distribution in Fig 4c (box plot only)"
+   },
+   "v_on_right": true,
+   "back_wf": 3.95,
+   "front_wf": 4.7,
+   "stack": [
+    {
+     "name": "ICBA",
+     "d_nm": 40,
+     "Eg": 1.9,
+     "chi": 3.74,
+     "eps": 3.9,
+     "Nc": 2.5e+21,
+     "Nv": 2.5e+21,
+     "mu_n": 0.0169,
+     "mu_p": 0.0169,
+     "ND": 1e+17,
+     "NA": 0,
+     "Nt": 1000000000000000.0,
+     "src": {
+      "d_nm": "ASSUMED (not reported)",
+      "chi": "Ye21 SI Fig 15 (LUMO -3.74 eV)",
+      "mu_n": "Aldamasy (16.9e-3)",
+      "Eg": "ASSUMED - NEED SOURCE",
+      "eps": "ASSUMED - NEED SOURCE",
+      "Nc": "ASSUMED - NEED SOURCE",
+      "Nv": "ASSUMED - NEED SOURCE",
+      "ND": "ASSUMED - NEED SOURCE",
+      "Nt": "ASSUMED"
+     }
+    },
+    {
+     "name": "CsSnI3",
+     "d_nm": 400,
+     "Eg": 1.31,
+     "chi": 3.62,
+     "eps": 29.0,
+     "Nc": 1e+18,
+     "Nv": 1e+18,
+     "mu_n": 5.6,
+     "mu_p": 2.4,
+     "ND": 0,
+     "NA": 1e+16,
+     "Nt": 3900000000000000.0,
+     "sigma": 1e-15,
+     "src": {
+      "d_nm": "CALIBRATED (this work)",
+      "Eg": "Ye21",
+      "chi": "Ye21 SI Note 3 (UPS + Eg)",
+      "eps": "Ye21 SI Note 5 (measured ~29)",
+      "mu_n": "Ye21 SCLC",
+      "mu_p": "Ye21 SCLC",
+      "NA": "CALIBRATED (this work)",
+      "Nt": "Ye21 SCLC trap density (start), FIT | set to 3900000000000000.0",
+      "Nc": "ASSUMED",
+      "Nv": "ASSUMED"
+     }
+    },
+    {
+     "name": "PEDOT-PSS",
+     "d_nm": 40,
+     "Eg": 1.6,
+     "chi": 3.4,
+     "eps": 3.0,
+     "Nc": 2.2e+18,
+     "Nv": 1.8e+19,
+     "mu_n": 0.045,
+     "mu_p": 0.045,
+     "ND": 0,
+     "NA": 1e+18,
+     "Nt": 1000000000000000.0,
+     "src": {
+      "d_nm": "ASSUMED (not reported)",
+      "all": "Hossain22 PEDOT:PSS set; VB 5.0 eV agrees with Ye21 (-5.0 eV)"
+     }
+    }
+   ],
+   "interfaces": {
+    "ICBA/CsSnI3": {
+     "N": 3000000000000.0,
+     "sigma": 1e-15,
+     "Et": 0.6
+    }
+   },
+   "fit": {
+    "Nt_CsSnI3": [
+     100000000000000.0,
+     1e+17
+    ],
+    "NA_CsSnI3": [
+     1e+16,
+     1e+18
+    ],
+    "d_CsSnI3": [
+     400,
+     600
+    ],
+    "N_if": [
+     1000000000.0,
+     10000000000000.0
+    ]
+   },
+   "N_if": 3000000000000.0,
+   "T_opt": 0.7,
+   "Rs_ohm_cm2": 3.0,
+   "simulated": {
+    "Voc": 0.4799,
+    "Jsc": 19.31,
+    "FF": 59.48,
+    "PCE": 5.512,
+    "z_distance": 0.54
+   },
+   "notes": [
+    "Nt kept at Ye SCLC value 3.9e15 (Nt 2e16 fits equally well; not identifiable)",
+    "NA 1e16 fitted (below Kumar Hall ~1e17 with SnF2: report as tension)",
+    "d 400 nm fitted (not reported)",
+    "N_if (ICBA/CsSnI3) 3e12 cm-2 fitted",
+    "T_opt 0.70 common optical factor; Rs 3 Ohm cm2 (Rs 6 pushes FF out of band)",
+    "Simulated L ~400 nm vs measured film ~16 nm: report honestly",
+    "ICBA Eg/eps/Nc/Nv/ND still ASSUMED - need sources"
+   ]
+  },
+  "MASnI3_Fujihara2017": {
+   "name": "MASnI3_Fujihara2017",
+   "target": {
+    "Voc": 0.45,
+    "Voc_sd": 0.01,
+    "Jsc": 11.82,
+    "Jsc_sd": 1.2,
+    "FF": 40.0,
+    "FF_sd": 3.0,
+    "PCE": 2.14,
+    "PCE_sd": 0.35,
+    "n": 20,
+    "src": "Fujihara17 Table 2 / ESI Table S2, LT-Mix, 20 cells, 1.8x1.8 mm2 mask"
+   },
+   "v_on_right": true,
+   "back_wf": 3.95,
+   "front_wf": 4.7,
+   "stack": [
+    {
+     "name": "C60",
+     "d_nm": 30,
+     "Eg": 1.7,
+     "chi": 4.5,
+     "eps": 6.0,
+     "Nc": 1e+19,
+     "Nv": 1e+19,
+     "mu_n": 1.6,
+     "mu_p": 1.6,
+     "ND": 1e+18,
+     "NA": 0,
+     "Nt": 100000000000000.0,
+     "src": {
+      "d_nm": "Fujihara17 Methods (30 nm)",
+      "all_else": "same C60 set as FASNI3_AKTAS (Aktas23/Aldamasy/Hakami25)"
+     }
+    },
+    {
+     "name": "MASnI3",
+     "d_nm": 126,
+     "Eg": 1.23,
+     "chi": 4.07,
+     "eps": 8.2,
+     "Nc": 1e+18,
+     "Nv": 1e+18,
+     "mu_n": 1.42,
+     "mu_p": 0.18,
+     "ND": 0,
+     "NA": 1e+17,
+     "Nt": 1000000000000000.0,
+     "Krad": 1.4e-09,
+     "sigma": 1e-15,
+     "src": {
+      "d_nm": "Fujihara17 Table 1 / ESI Table S1 (LT-Mix 126 nm)",
+      "Eg": "Noel14 1.23 eV (Fujihara IPCE edge ~1000 nm agrees)",
+      "chi": "Tao19 EA 4.07 (alt. IE 5.39 - Eg = 4.16)",
+      "eps": "ASSUMED",
+      "Nc": "ASSUMED",
+      "Nv": "ASSUMED",
+      "mu_n": "Noel14 THz (DERIVED split)",
+      "mu_p": "same",
+      "Krad": "Noel14 1.4e-9",
+      "NA": "CALIBRATED (this work) 1e17 (1e16 gives Voc 0.68-0.85; 1e18 gives Jsc ~5)",
+      "Nt": "CALIBRATED (this work) 1e15 (1e16 also inside band: 0.448/10.0/43.1/1.94)"
+     }
+    },
+    {
+     "name": "PEDOT-PSS",
+     "d_nm": 40,
+     "Eg": 1.6,
+     "chi": 3.4,
+     "eps": 3.0,
+     "Nc": 2.2e+18,
+     "Nv": 1.8e+19,
+     "mu_n": 0.045,
+     "mu_p": 0.045,
+     "ND": 0,
+     "NA": 1e+18,
+     "Nt": 1000000000000000.0,
+     "src": {
+      "d_nm": "ASSUMED (AI 4083, 3000 rpm; thickness not reported)",
+      "all": "Hossain22 PEDOT:PSS set (same as CSSNI3_YE)"
+     }
+    }
+   ],
+   "interfaces": {
+    "C60/MASnI3": {
+     "N": 100000000000.0,
+     "sigma": 1e-15,
+     "Et": 0.6
+    }
+   },
+   "N_if": 100000000000.0,
+   "T_opt": 0.7,
+   "Rs_ohm_cm2": 15.0,
+   "back_wf_effective": 4.5,
+   "simulated": {
+    "Voc": 0.4593,
+    "Jsc": 12.983,
+    "FF": 39.78,
+    "PCE": 2.373,
+    "z_distance": 0.75
+   },
+   "notes": [
+    "Planar p-i-n device chosen because the mesoporous Noel 2014 device cannot be represented in 1-D (R6: Jsc ~4 vs 16.8)",
+    "chi 4.07 eV = Tao EA; 4.16 gives Voc 0.52-0.85 V (too high at NA <= 1e17)",
+    "NA 1e17 fitted (with 20% SnF2 in the precursor; Noel p0 5.8e18 without SnF2)",
+    "Nt 1e15-1e16 both inside the band (not separately identifiable); N_if (C60/MASnI3) 1e11 cm-2",
+    "Rs 15 Ohm cm2 fitted (FF 0.40; Fujihara attribute low FF of some devices to series resistance)",
+    "T_opt 0.70 common optical factor (same as FASnI3 and CsSnI3); PEDOT:PSS 40 nm ASSUMED",
+    "Simulated L ~150 nm (Nt 1e15, NA 1e17); Noel measured ~30 nm on a different (SnF2-free, p0 5.8e18) film"
+   ]
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "absorbers": {
+  "FA": "FASnI3_Aktas2023",
+  "CS": "CsSnI3_Ye2021",
+  "MA": "MASnI3_Fujihara2017"
+ },
+ "ETL": [
+  "C60",
+  "PCBM",
+  "ICBA"
+ ],
+ "HTL": [
+  "PEDOT-PSS",
+  "NiO",
+  "PTAA",
+  "CuSCN"
+ ],
+ "reference_sets": {
+  "C60": "ETL_C60_Hossain2022",
+  "PCBM": "ETL_PCBM_Hossain2022",
+  "ICBA": "ETL_ICBA_Calib-Ye21",
+  "PEDOT-PSS": "HTL_PEDOT-PSS_Hossain2022",
+  "NiO": "HTL_NiO_Hossain2022",
+  "PTAA": "HTL_PTAA_Hossain2025AEM",
+  "CuSCN": "HTL_CuSCN_Hossain2022"
+ },
+ "thickness_grid": {
+  "ETL": [
+   20,
+   40,
+   70
+  ],
+  "HTL": [
+   10,
+   30,
+   60
+  ]
+ },
+ "defaults": {
+  "Nc": 2.2e+18,
+  "Nv": 1.8e+19,
+  "Nt": 1000000000000000.0,
+  "ND": 0,
+  "NA": 0
+ },
+ "contacts": "flatband",
+ "run": {
+  "smoke": false,
+  "diag": false,
+  "A": false,
+  "B": false,
+  "retry": false,
+  "repeat": false,
+  "jiang": false,
+  "nd_test": false,
+  "nd_check": false,
+  "C": false,
+  "D": false,
+  "E": false,
+  "F": false,
+  "H": false,
+  "G": false,
+  "I": false,
+  "J": false,
+  "K": false,
+  "R8": false,
+  "R1": false,
+  "R2": false,
+  "R3": false,
+  "R4": false,
+  "R5": false,
+  "R6": false,
+  "R7": false,
+  "J2": false,
+  "V": false,
+  "W": false,
+  "R1b": false,
+  "P": false,
+  "BD": false,
+  "P2": true
+ },
+ "absorbers_to_run": [
+  "FA",
+  "CS",
+  "MA"
+ ],
+ "ND_levels": [
+  1e+17,
+  1e+18,
+  1e+19,
+  1e+20
+ ],
+ "G_ND": [
+  1e+16,
+  1e+18
+ ],
+ "I_Nif": [
+  10000000000.0,
+  1000000000000.0
+ ],
+ "K_r": 20
+}

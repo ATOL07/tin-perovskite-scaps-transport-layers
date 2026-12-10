@@ -1,0 +1,164 @@
+{
+ "rounds": [
+  {
+   "name": "R4 FASnI3: common optical factor + series resistance",
+   "device": "FA",
+   "run": false,
+   "csv": "calib_FASnI3_Aktas2023_r4.csv",
+   "why": "T_opt fixed to the CsSnI3 value (0.65-0.70, same glass/ITO front). FF was ~74-78% vs 64% measured -> add Rs. SAM WF near its measured 5.30 eV.",
+   "grid": {
+    "T_opt": [
+     0.65,
+     0.7
+    ],
+    "FASnI3.chi": [
+     4.12
+    ],
+    "front_wf": [
+     5.33,
+     5.36,
+     5.4
+    ],
+    "FASnI3.Nt": [
+     1e+16
+    ],
+    "N_if": [
+     1000000000000.0,
+     3000000000000.0
+    ],
+    "Rs": [
+     0.0,
+     3.0,
+     6.0
+    ]
+   }
+  },
+  {
+   "name": "R5a FASnI3: Nt matched to measured diffusion length",
+   "device": "FA",
+   "run": false,
+   "csv": "calib_FASnI3_Aktas2023_r4.csv",
+   "why": "Nt is not identifiable (1e14-3e16 all fit). Nt 3e16 gives L ~300 nm, closer to the measured 35-265 nm than Nt 1e16 (L ~460 nm).",
+   "grid": {
+    "T_opt": [
+     0.7
+    ],
+    "FASnI3.chi": [
+     4.12
+    ],
+    "front_wf": [
+     5.36,
+     5.4
+    ],
+    "FASnI3.Nt": [
+     3e+16
+    ],
+    "N_if": [
+     1000000000000.0
+    ],
+    "Rs": [
+     6.0
+    ]
+   }
+  },
+  {
+   "name": "R5b CsSnI3: same series resistance treatment as FASnI3",
+   "device": "CS",
+   "run": false,
+   "csv": "calib_CsSnI3_Ye2021_r5.csv",
+   "why": "FASnI3 needs Rs ~6 Ohm cm2; Ye EIS gives Rs 43.8 Ohm (area not reported). Check CsSnI3 stays in band with Rs 3-6.",
+   "grid": {
+    "T_opt": [
+     0.65,
+     0.7
+    ],
+    "CsSnI3.Nt": [
+     3900000000000000.0,
+     2e+16
+    ],
+    "CsSnI3.NA": [
+     1e+16
+    ],
+    "CsSnI3.d_nm": [
+     400
+    ],
+    "N_if": [
+     3000000000000.0,
+     10000000000000.0
+    ],
+    "Rs": [
+     3.0,
+     6.0
+    ]
+   }
+  },
+  {
+   "name": "R6 MASnI3 (Noel 2014): first exploration",
+   "device": "MA",
+   "run": false,
+   "csv": "calib_MASnI3_Noel2014_r6.csv",
+   "why": "chi from Tao (4.07 EA or 4.16 = IE - Eg); Nt, N_if, Rs unknown; NA 5.8e18 (Noel THz) vs 1e17 to see how much the very high doping limits Jsc in 1-D (no mesoporous collection).",
+   "grid": {
+    "T_opt": [
+     0.7
+    ],
+    "MASnI3.chi": [
+     4.07,
+     4.16
+    ],
+    "MASnI3.NA": [
+     5.8e+18,
+     1e+17
+    ],
+    "MASnI3.Nt": [
+     100000000000000.0,
+     1e+16,
+     1e+17
+    ],
+    "N_if": [
+     10000000000.0,
+     1000000000000.0
+    ],
+    "Rs": [
+     2.0,
+     10.0
+    ]
+   }
+  },
+  {
+   "name": "R7 MASnI3 planar (Fujihara 2017): first scan",
+   "device": "MF",
+   "run": false,
+   "csv": "calib_MASnI3_Fujihara2017_r7.csv",
+   "why": "Planar p-i-n, 20-cell statistics. T_opt 0.70 as for FA/CS. chi 4.07/4.16 (Tao); NA unknown with 20% SnF2; Nt, N_if, Rs unknown.",
+   "grid": {
+    "T_opt": [
+     0.7
+    ],
+    "MASnI3.chi": [
+     4.07,
+     4.16
+    ],
+    "MASnI3.NA": [
+     1e+16,
+     1e+17,
+     1e+18
+    ],
+    "MASnI3.Nt": [
+     1000000000000000.0,
+     1e+16,
+     1e+17
+    ],
+    "N_if": [
+     10000000000.0,
+     100000000000.0,
+     1000000000000.0
+    ],
+    "Rs": [
+     5.0,
+     15.0
+    ]
+   }
+  }
+ ]
+}

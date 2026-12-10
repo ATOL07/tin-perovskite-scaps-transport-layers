@@ -1,0 +1,182 @@
+{
+ "FA|C60|PEDOT-PSS": {
+  "d_etl": 20,
+  "d_htl": 10,
+  "PCE": 2.8963
+ },
+ "FA|C60|NiO": {
+  "d_etl": 20,
+  "d_htl": 10,
+  "PCE": 3.4314
+ },
+ "FA|C60|PTAA": {
+  "d_etl": 20,
+  "d_htl": 10,
+  "PCE": 3.3322
+ },
+ "FA|C60|CuSCN": {
+  "d_etl": 20,
+  "d_htl": 30,
+  "PCE": 3.8295
+ },
+ "FA|PCBM|PEDOT-PSS": {
+  "d_etl": 20,
+  "d_htl": 10,
+  "PCE": 3.7613
+ },
+ "FA|PCBM|NiO": {
+  "d_etl": 20,
+  "d_htl": 10,
+  "PCE": 4.3553
+ },
+ "FA|PCBM|PTAA": {
+  "d_etl": 20,
+  "d_htl": 10,
+  "PCE": 4.2382
+ },
+ "FA|PCBM|CuSCN": {
+  "d_etl": 20,
+  "d_htl": 30,
+  "PCE": 4.8682
+ },
+ "FA|ICBA|PEDOT-PSS": {
+  "d_etl": 20,
+  "d_htl": 10,
+  "PCE": 2.7095
+ },
+ "FA|ICBA|NiO": {
+  "d_etl": 20,
+  "d_htl": 10,
+  "PCE": 3.2065
+ },
+ "FA|ICBA|PTAA": {
+  "d_etl": 20,
+  "d_htl": 10,
+  "PCE": 3.1139
+ },
+ "FA|ICBA|CuSCN": {
+  "d_etl": 20,
+  "d_htl": 30,
+  "PCE": 3.5807
+ },
+ "CS|C60|PEDOT-PSS": {
+  "d_etl": 20,
+  "d_htl": 10,
+  "PCE": 5.2827
+ },
+ "CS|C60|NiO": {
+  "d_etl": 20,
+  "d_htl": 10,
+  "PCE": 5.3595
+ },
+ "CS|C60|PTAA": {
+  "d_etl": 20,
+  "d_htl": 10,
+  "PCE": 5.3576
+ },
+ "CS|C60|CuSCN": {
+  "d_etl": 20,
+  "d_htl": 10,
+  "PCE": 5.3578
+ },
+ "CS|PCBM|PEDOT-PSS": {
+  "d_etl": 20,
+  "d_htl": 10,
+  "PCE": 5.4311
+ },
+ "CS|PCBM|NiO": {
+  "d_etl": 20,
+  "d_htl": 10,
+  "PCE": 5.5161
+ },
+ "CS|PCBM|PTAA": {
+  "d_etl": 20,
+  "d_htl": 10,
+  "PCE": 5.5128
+ },
+ "CS|PCBM|CuSCN": {
+  "d_etl": 20,
+  "d_htl": 10,
+  "PCE": 5.5146
+ },
+ "CS|ICBA|PEDOT-PSS": {
+  "d_etl": 20,
+  "d_htl": 10,
+  "PCE": 6.35
+ },
+ "CS|ICBA|NiO": {
+  "d_etl": 20,
+  "d_htl": 10,
+  "PCE": 6.4441
+ },
+ "CS|ICBA|PTAA": {
+  "d_etl": 20,
+  "d_htl": 10,
+  "PCE": 6.4417
+ },
+ "CS|ICBA|CuSCN": {
+  "d_etl": 20,
+  "d_htl": 10,
+  "PCE": 6.4423
+ },
+ "MA|C60|PEDOT-PSS": {
+  "d_etl": 20,
+  "d_htl": 10,
+  "PCE": 5.2909
+ },
+ "MA|C60|NiO": {
+  "d_etl": 20,
+  "d_htl": 10,
+  "PCE": 5.7595
+ },
+ "MA|C60|PTAA": {
+  "d_etl": 20,
+  "d_htl": 10,
+  "PCE": 5.6066
+ },
+ "MA|C60|CuSCN": {
+  "d_etl": 20,
+  "d_htl": 10,
+  "PCE": 5.7589
+ },
+ "MA|PCBM|PEDOT-PSS": {
+  "d_etl": 70,
+  "d_htl": 10,
+  "PCE": 5.805
+ },
+ "MA|PCBM|NiO": {
+  "d_etl": 70,
+  "d_htl": 10,
+  "PCE": 6.3099
+ },
+ "MA|PCBM|PTAA": {
+  "d_etl": 70,
+  "d_htl": 10,
+  "PCE": 6.1479
+ },
+ "MA|PCBM|CuSCN": {
+  "d_etl": 70,
+  "d_htl": 10,
+  "PCE": 6.3091
+ },
+ "MA|ICBA|PEDOT-PSS": {
+  "d_etl": 20,
+  "d_htl": 10,
+  "PCE": 5.5689
+ },
+ "MA|ICBA|NiO": {
+  "d_etl": 20,
+  "d_htl": 10,
+  "PCE": 6.0555
+ },
+ "MA|ICBA|PTAA": {
+  "d_etl": 20,
+  "d_htl": 10,
+  "PCE": 5.8893
+ },
+ "MA|ICBA|CuSCN": {
+  "d_etl": 20,
+  "d_htl": 10,
+  "PCE": 6.0553
+ }
+}

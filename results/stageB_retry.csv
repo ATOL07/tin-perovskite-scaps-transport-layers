@@ -1,0 +1,10 @@
+stage,absorber,ETL,HTL,etl_set,htl_set,d_etl,d_htl,Voc,Jsc,FF,PCE,ok,seconds
+B-retry,CS,C60,NiO,ETL_C60_Hossain2022,HTL_NiO_Fatima2023,20,10,,,,,False,300.5
+B-retry,CS,C60,NiO,ETL_C60_Araujo2024,HTL_NiO_Fatima2023,20,10,,,,,False,300.4
+B-retry,CS,C60,NiO,ETL_C60_Sabbah2022,HTL_NiO_Fatima2023,20,10,,,,,False,300.4
+B-retry,CS,C60,NiO,ETL_C60_Noman2023,HTL_NiO_Fatima2023,20,10,,,,,False,300.3
+B-retry,CS,C60,NiO,ETL_C60_Alqudah2026,HTL_NiO_Fatima2023,20,10,,,,,False,300.4
+B-retry,CS,PCBM,NiO,ETL_PCBM_Hakami2025,HTL_NiO_Fatima2023,20,10,,,,,False,300.5
+B-retry,CS,PCBM,NiO,ETL_PCBM_Hossain2022,HTL_NiO_Fatima2023,20,10,,,,,False,300.4
+B-retry,CS,PCBM,NiO,ETL_PCBM_Ijam2025,HTL_NiO_Fatima2023,20,10,,,,,False,300.4
+B-retry,CS,PCBM,NiO,ETL_PCBM_RahmanAlam2026,HTL_NiO_Fatima2023,20,10,,,,,False,300.4
