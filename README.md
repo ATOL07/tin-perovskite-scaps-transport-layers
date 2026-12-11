@@ -1,6 +1,6 @@
 # Data and code for: Borrowed parameters, different answers: how literature transport-layer data steer SCAPS-1D design of tin perovskite solar cells
 
-Authors: Khairul Islam Atol, Jahid Rehman Department of Electronics and Communication Engineering, Hajee Mohammad Danesh Science and Technology University, Dinajpur 5200, Bangladesh
+Authors: Khairul Islam Atol, Jahid Rehman, Department of Electronics and Communication Engineering, Hajee Mohammad Danesh Science and Technology University, Dinajpur 5200, Bangladesh
 
 Related article: submitted to Solar Energy Materials and Solar Cells (citation to be added on acceptance).
 
