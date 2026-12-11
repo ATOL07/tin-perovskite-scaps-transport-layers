@@ -5,6 +5,9 @@ authors:
   - family-names: "Atol"
     given-names: "Khairul Islam"
     affiliation: "Hajee Mohammad Danesh Science and Technology University"
+  - family-names: "Rehman"
+    given-names:   "Jahid"
+    affiliation: "Hajee Mohammad Danesh Science and Technology University"
 version: "1.0"
 date-released: "2026-12-10"
 license: MIT
